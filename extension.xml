@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>xrowodata</name>
-        <version>1.0.0</version>
+        <version>0.0.0.1</version>
+        <status>deprecated</status>
         <copyright>Copyright (C) 2003-2011 xrow GmbH</copyright>
         <license>GPL</license>
         <info_url>http://projects.ez.no/xrowodata</info_url>

@@ -48,3 +48,5 @@ Use http://metasapiens.com/sesame/data-browser/preview/
 or use a client SDK to access the data. 
 
 You find an php example in extension/xrowodata/bin/test.php
+
+**Official status:** Officially Deprecated for Exponential 6.
